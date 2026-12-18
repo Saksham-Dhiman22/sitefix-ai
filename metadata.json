@@ -1,0 +1,6 @@
+{
+  "name": "SiteFix AI",
+  "description": "AI Website Audit & Conversion Optimization Platform — evaluate SEO, performance, user experience, accessibility, and conversion optimization with actionable AI recommendations and PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
